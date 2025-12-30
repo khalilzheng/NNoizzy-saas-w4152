@@ -5,7 +5,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby "3.4.7"
 
 gem "rails", "~> 7.1.3"
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.6"
 gem "puma", "~> 6.4"
 gem "sassc-rails"
 gem "turbo-rails"
