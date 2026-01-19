@@ -20,7 +20,7 @@ group :development, :test do
   gem "database_cleaner-active_record"
   gem "capybara"
   gem "selenium-webdriver", ">= 4.8"
-  gem "listen", "~> 3.3"
+  gem "listen", "~> 3.10"
   gem "debug", platforms: [:mri]
 end
 
